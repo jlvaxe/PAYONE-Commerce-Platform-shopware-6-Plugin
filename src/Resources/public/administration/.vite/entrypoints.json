@@ -3,11 +3,11 @@
   "entryPoints": {
     "payone-commerce-platform": {
       "css": [
-        "/bundles/payonecommerceplatform/administration/assets/payone-commerce-platform-siYGRFnG.css"
+        "/bundles/payonecommerceplatform/administration/assets/payone-commerce-platform-8UUoZMo2.css"
       ],
       "dynamic": [],
       "js": [
-        "/bundles/payonecommerceplatform/administration/assets/payone-commerce-platform-nXmswOg5.js"
+        "/bundles/payonecommerceplatform/administration/assets/payone-commerce-platform-C7CvmF0n.js"
       ],
       "legacy": false,
       "preload": []
